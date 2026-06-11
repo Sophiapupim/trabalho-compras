@@ -56,6 +56,7 @@ function apagarItem(indice) {
 
     mostrarListaAtual()
 }
+ 
 
 function marcarItem(indice) {
     itens[indice].marcado = !itens[indice].marcado
