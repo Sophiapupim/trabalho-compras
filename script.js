@@ -51,6 +51,7 @@ function mostrarListaAtual() {
     }
 }
 
+
 function apagarItem(indice) {
     itens.splice(indice, 1)
 
